@@ -1,4 +1,4 @@
-
+//  Вывести таблицу значений функции y = sin(x) для x от 0 до π с шагом π/10
 
 #include <iostream>
 #include <cmath>

@@ -1,5 +1,6 @@
+// Разложить число на простые множители
 #include <iostream>
-#include <vector>
+#include <vector> // эта библиотека используется для хранения простых множителей в динамическом массиве
 #include <windows.h>
 
 int main(){
@@ -13,9 +14,9 @@ int main(){
     int original = n;
     std::vector<int> factors;
 
-    for (int divisor = 2; divisor * divisor <= n; ++divisor) {
+    for (int divisor = 2; divisor * divisor <= n; ++divisor) { // проверка делителей до квадратного корня из n
         while (n % divisor == 0) {
-            factors.push_back(divisor);
+            factors.push_back(divisor); // добавление делителя в список простых множителей
             n /= divisor;
         }
     }
