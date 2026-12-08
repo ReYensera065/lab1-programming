@@ -1,7 +1,8 @@
 // Проверка, является ли число палиндромом (без использования строковых функций)
 #include <iostream>
-#include <windows.h>
 #include <cmath>
+#include <windows.h>
+
 
 int main(){
     SetConsoleCP(65001);
