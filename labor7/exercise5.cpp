@@ -1,11 +1,16 @@
+// Задача: Вывести данные в виде красиво отформатированной таблицы.
+
 #include <iostream>
 #include <vector>
 #include <tuple>
 #include <iomanip>
 #include <string>
 #include <numeric>
+#include <windows.h>
 
 int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     std::vector<std::tuple<std::string, int, double>> students = {
         {"Иван", 25, 4.5},
         {"Мария", 22, 4.85},

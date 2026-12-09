@@ -1,8 +1,8 @@
 #include <iostream>
-#include <cstdlib>
-#include <ctime>
+#include <cstdlib> // библиотека для функции rand() а именно для генирации случайных чисел
+#include <ctime> // библиотека для функции time() а именно для инициализации генератора случайных чисел
 #include <windows.h>
-using namespace std;
+using namespace std; // делает так, что бы не писать std в std::cout, std::cin, std::endl
 
 int main(){
     SetConsoleCP(65001);

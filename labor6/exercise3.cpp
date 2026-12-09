@@ -1,7 +1,13 @@
+// Задача: Транспонировать матрицу
+// (поменять строки и столбцы местами).
+
 #include <iostream>
 #include <vector>
+#include <windows.h>
 
-int main() {
+int main(){
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     std::vector<std::vector<int>> matrix = {
         {1, 2, 3},
         {4, 5, 6},

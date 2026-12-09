@@ -1,10 +1,18 @@
+// Задача: Даны два списка. Найти:
+// • Объединение (все элементы без дубликатов)
+// • Пересечение (общие элементы)
+// • Разность (элементы первого, которых нет во втором)
+
 #include <iostream>
 #include <vector>
 #include <set>
 #include <algorithm>
 #include <iterator>
+#include <windows.h>
 
-int main() {
+int main(){
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     std::vector<int> list1 = {1, 2, 3, 4, 5};
     std::vector<int> list2 = {4, 5, 6, 7, 8};
 

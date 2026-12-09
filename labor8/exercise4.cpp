@@ -1,5 +1,12 @@
+// Задача: Реализовать рекурсивные функции:
+// • Сумма цифр числа
+// • Переворот строки
+// • Проверка палиндрома
+// • Бинарный поиск
+
 #include <iostream>
 #include <string>
+#include <windows.h>
 
 int sumDigits(int n) {
     if (n < 10) return n;
@@ -26,6 +33,9 @@ int binarySearch(int arr[], int target, int low, int high) {
 }
 
 int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
+
     std::cout << sumDigits(12345) << "\n";        // 15
     std::cout << reverseString("Python") << "\n"; // nohtyP
     std::cout << isPalindrome("racecar") << "\n"; // 1

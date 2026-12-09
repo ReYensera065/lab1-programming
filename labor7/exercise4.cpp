@@ -1,6 +1,9 @@
+// Задача: Проверить корректность email, телефона, URL.
+
 #include <iostream>
 #include <string>
 #include <regex>
+#include <windows.h>
 
 bool validateEmail(const std::string& email) {
     std::regex pattern(R"(^[\w.+-]+@[\w-]+\.[\w.-]+$)");
@@ -18,6 +21,9 @@ bool validateUrl(const std::string& url) {
 }
 
 int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
+
     std::cout << std::boolalpha;
 
     std::cout << "Email valid: " << validateEmail("ivan@example.com") << "\n";   // true

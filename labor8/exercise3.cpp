@@ -1,6 +1,8 @@
-#include "exercise3.h"
+// Задача: Реализовать математические функции через модуль.
 
-int gcd(int a, int b) {
+#include "exercise3.h" //  подключаем заголовочный файл с объявлениями функций
+
+int gcd(int a, int b) { // функция для нахождения наибольшего общего делителя (НОД) двух чисел
     while (b != 0) {
         int temp = b;
         b = a % b;
@@ -9,11 +11,11 @@ int gcd(int a, int b) {
     return a;
 }
 
-int lcm(int a, int b) {
+int lcm(int a, int b) { // функция для нахождения наименьшего общего кратного (НОК) двух чисел
     return (a * b) / gcd(a, b);
 }
 
-bool isPerfect(int n) {
+bool isPerfect(int n) { //  функция для проверки, является ли число совершенным (сумма его делителей равна самому числу)
     if (n < 2) return false;
     int sum = 0;
     for (int i = 1; i < n; ++i) {

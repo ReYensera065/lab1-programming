@@ -1,11 +1,20 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
-#include <numeric>
-#include <random>
-#include <iomanip>
+// Задача: Написать программу, которая:
+// 1. Создаёт список из N случайных чисел
+// 2. Находит сумму, среднее, минимум, максимум
+// 3. Сортирует список
+// 4. Удаляет дубликаты (сохраняя порядок)
 
-int main() {
+#include <iostream>
+#include <vector> // эта библиотека используется для хранения случайных чисел в динамическом массиве
+#include <algorithm> // эта библиотека используется для сортировки и удаления дубликатов
+#include <numeric> // эта библиотека используется для вычисления суммы и среднего
+#include <random> // эта библиотека используется для генерации случайных чисел
+#include <iomanip>
+#include <windows.h>
+
+int main(){
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     // 1. Создаём список из N случайных чисел
     int n;
     std::cout << "Введите N: ";

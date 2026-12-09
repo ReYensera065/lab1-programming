@@ -1,5 +1,8 @@
+// Задача: Реализовать шифр Цезаря — сдвиг каждой буквы на K позиций.
+
 #include <iostream>
 #include <string>
+#include <windows.h>
 
 std::string caesarCipher(const std::string& text, int shift) {
     std::string result = text;
@@ -13,6 +16,8 @@ std::string caesarCipher(const std::string& text, int shift) {
 }
 
 int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     std::string original = "Hello, World!";
     std::string encrypted = caesarCipher(original, 3);
     std::string decrypted = caesarCipher(encrypted, -3);

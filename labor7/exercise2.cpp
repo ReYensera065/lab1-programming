@@ -1,7 +1,10 @@
+// Задача: Проверить, является ли строка палиндромом (игнорируя регистр, пробелы, пунктуацию).
+
 #include <iostream>
 #include <string>
 #include <algorithm>
 #include <cctype>
+#include <windows.h>
 
 bool isPalindrome(const std::string& text) {
     // Очистка: только буквы и цифры, нижний регистр
@@ -19,6 +22,8 @@ bool isPalindrome(const std::string& text) {
 }
 
 int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
     std::string tests[] = {
         "А роза упала на лапу Азора",
         "Madam, I'm Adam",

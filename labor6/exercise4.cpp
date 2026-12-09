@@ -1,13 +1,19 @@
+// Задача: Создать список студентов (имя, возраст, средний балл). Найти:
+// • Самого старшего • С самым высоким баллом • Средний возраст
+
 #include <iostream>
 #include <vector>
-#include <tuple>
+#include <tuple> // эта библиотека используется для хранения данных в виде кортежей
 #include <algorithm>
 #include <numeric>
 #include <iomanip>
 #include <string>
+#include <windows.h>
 
-int main() {
-    std::vector<std::tuple<std::string, int, double>> students = {
+int main(){
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
+    std::vector<std::tuple<std::string, int, double>> students = { // создаём список студентов в виде вектора кортежей
         {"Иван", 25, 4.5},
         {"Мария", 22, 4.8},
         {"Пётр", 30, 4.2},
@@ -15,7 +21,7 @@ int main() {
     };
 
     // Самый старший
-    auto oldest = *std::max_element(students.begin(), students.end(),
+    auto oldest = *std::max_element(students.begin(), students.end(), // используем std::max_element для нахождения студента с максимальным возрастом
         [](const auto& a, const auto& b) {
             return std::get<1>(a) < std::get<1>(b);
         });
