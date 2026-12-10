@@ -10,32 +10,50 @@ int main(){
     std::vector<std::string> stack; // создаём вектор для хранения элементов стека
     int command = 0;
 
-    while (true) { // бесконечны цикл для вывода 3х команд а именно , добавление в стек, вывод стека и выход из программы
+    while (true) { // бесконечный цикл меню: добавление в стек, вывод стека, выход
         std::cout << "\n1 - добавить (push)\n2 - вывести стек (pop)\n0 - выход\n> ";
         if (!(std::cin >> command)) break;
         std::cin.ignore(1000, '\n'); // очищаем буфер ввода, чтобы избежать проблем с getline после cin
 
-        switch (command) { // переключатель для выбора команд состоящий из 3х кейсов, добавление в стек, вывод стека и выход из программы
+        switch (command) { // переключатель из 3 кейсов: добавление, вывод, выход
             case 1: {
                 std::string value;
-                std::cout << "Значение: ";
-                std::getline(std::cin, value);
-                stack.push_back(value); // добавление значения в стек
-                std::cout << "Добавлено: " << value << "\n";
-                break;
+                std::cout << "Вводите значения (STOP - конец ввода):\n";
+                while (true) { // цикличный ввод значений, пока не введено STOP
+                    std::cout << "> ";
+                    if (!std::getline(std::cin, value)) break; // ввод закончился или ошибка потока
+                    if (value == "STOP") break;               // сигнал конца ввода, в стек не попадает
+                    stack.push_back(value);                   // добавление значения в стек (push)
+                    std::cout << "Добавлено: " << value << "\n";
+                }
+                break; // выход из switch, возврат в меню
             }
-            case 2:
+            case 2: {
+
                 if (stack.empty()) {
                     std::cout << "Стек пуст\n";
+
                 } else {
+
+                    std::cout << "Верхний элемент:   ";
+                    // for (auto it = stack.rbegin(); it != stack.rend(); ++it) {
+                    //     std::cout << *it << " ";
+                    //     }
+
+                    std::cout << "Количество символов: \n "<< stack.size();
+
                     std::cout << "Стек: ";
-                    while (!stack.empty()) { // вывод стека в обратном порядке, начиная с последнего добавленного элемента
-                        std::cout << stack.back() << " ";
-                        stack.pop_back();
+                    for (const auto& item : stack) {
+                        std::cout << item << " ";
                     }
                     std::cout << "\n";
+
+
+                    std::cout << "\n";
+
                 }
                 break;
+            }
             case 0:
                 return 0;
             default:
