@@ -13,6 +13,7 @@
 int main(){
     SetConsoleCP(65001);
     SetConsoleOutputCP(65001);
+
     std::vector<int> list1 = {1, 2, 3, 4, 5};
     std::vector<int> list2 = {4, 5, 6, 7, 8};
 
@@ -50,5 +51,6 @@ int main(){
     for (int x : difference) std::cout << x << " ";
     std::cout << "\n";
 
+    std::cin.get();
     return 0;
 }

@@ -24,7 +24,7 @@ int main(){
     std::mt19937 gen(rd()); // инициализация генератора случайных чисел
     std::uniform_int_distribution<int> dist(1, 100); // малый диапазон, чтобы были дубликаты
 
-    std::vector<int> numbers;
+    std::vector<int> numbers(n);
     for (int& x : numbers) x = dist(gen); // создаём случайные числа и помещаем их в вектор
 
     std::cout << "Исходный список: ";
@@ -35,7 +35,7 @@ int main(){
     int sum = std::accumulate(numbers.begin(), numbers.end(), 0); // accumulate делает сумму элементов вектора
     std::cout << "сумма: " << sum << "\n";
     std::cout << std::fixed << std::setprecision(2);
-        std::cout << "Среднее: " << static_cast<double>(sum) / n << "\n"; // вычисляем среднее значение
+    std::cout << "Среднее: " << static_cast<double>(sum) / n << "\n"; // вычисляем среднее значение
     std::cout << "Минимум: " << *std::min_element(numbers.begin(), numbers.end()) << "\n";
     std::cout << "Максимум: " << *std::max_element(numbers.begin(), numbers.end()) << "\n";
 
@@ -50,5 +50,6 @@ int main(){
     for (int x : numbers) std::cout << x << " ";
     std::cout << "\n";
 
+    std::cin.get();
     return 0;
 }

@@ -23,6 +23,6 @@ int main(){
         std::cout << std::setw(8) << x
                   << std::setw(10) << y << "\n";
     }
-
+    std::cin.get();
     return 0;
 }

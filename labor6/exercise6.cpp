@@ -31,35 +31,34 @@ int main(){
             case 2: {
 
                 if (stack.empty()) {
-                    std::cout << "Стек пуст\n";
+                    std::cout << "Стек пуст \n";
 
                 } else {
 
                     std::cout << "Верхний элемент:   ";
-                    // for (auto it = stack.rbegin(); it != stack.rend(); ++it) {
-                    //     std::cout << *it << " ";
-                    //     }
+                    std::cout << stack.back() << '\n';
 
-                    std::cout << "Количество символов: \n "<< stack.size();
+                    std::cout << "Количество элементов:  "<< stack.size() << "\n";
 
                     std::cout << "Стек: ";
                     for (const auto& item : stack) {
                         std::cout << item << " ";
                     }
+                    stack.clear();
                     std::cout << "\n";
 
-
-                    std::cout << "\n";
 
                 }
                 break;
             }
             case 0:
                 return 0;
+
             default:
                 std::cout << "Нет такой команды\n"; // защита от ввода несуществующей команды
         }
     }
 
+    std::cin.get();
     return 0;
 }

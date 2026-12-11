@@ -26,5 +26,7 @@ int main() {
     std::cout << "Зашифровано: " << encrypted << "\n"; // Khoor, Zruog!
     std::cout << "Расшифровано: " << decrypted << "\n"; // Hello, World!
 
+    std::cout<<"Сделайте ввод, чтобы завершить команду ";
+    std::cin.get();
     return 0;
 }

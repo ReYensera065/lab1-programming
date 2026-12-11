@@ -37,6 +37,6 @@ int main(){
     std::cout << "Сумма цифр: " << total << "\n";
     std::cout << "Произведение цифр: " << product << "\n";
     std::cout << "Перевёрнутое число: " << reversedNum << "\n";
-
+    std::cin.get();
     return 0;
 }

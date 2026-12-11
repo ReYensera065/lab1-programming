@@ -42,5 +42,7 @@ int main() {
               << std::right << std::setw(8) << ""
               << std::setw(8) << avgGpa << "\n";
 
+    std::cout<<"Сделайте ввод, чтобы завершить команду ";
+    std::cin.get();
     return 0;
 }

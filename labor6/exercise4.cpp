@@ -56,5 +56,6 @@ int main(){
         std::cout << name << ": " << gpa << "\n";
     }
 
+    std::cin.get();
     return 0;
 }

@@ -23,6 +23,6 @@ int main(){
         b = temp;
     }
     std::cout << "\n";
-
+    std::cin.get();
     return 0;
 }

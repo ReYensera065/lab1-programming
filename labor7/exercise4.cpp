@@ -31,5 +31,7 @@ int main() {
     std::cout << "Phone valid: " << validatePhone("+7 (999) 123-45-67") << "\n"; // true
     std::cout << "URL valid: " << validateUrl("https://example.com") << "\n";    // true
 
+    std::cout<<"Сделайте ввод, чтобы завершить команду ";
+    std::cin.get();
     return 0;
 }

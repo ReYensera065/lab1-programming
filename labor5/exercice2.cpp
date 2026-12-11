@@ -26,6 +26,6 @@ int main(){
     std::cout << "Сумма: " << sumNumbers << "\n";
     std::cout << "Произведение (N!): " << product << "\n";
     std::cout << "Сумма квадратов: " << sumSquares << "\n";
-
+    std::cin.get();
     return 0;
 }

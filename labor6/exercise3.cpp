@@ -17,8 +17,7 @@ int main(){
     int rows = matrix.size();
     int cols = matrix[0].size();
 
-    std::vector<std::vector<int>> transposed(cols,
-                                             std::vector<int>(rows));
+    std::vector<std::vector<int>> transposed(cols, std::vector<int>(rows));
 
     for (int i = 0; i < rows; ++i) {
         for (int j = 0; j < cols; ++j) {
@@ -39,5 +38,6 @@ int main(){
         std::cout << "\n";
     }
 
+    std::cin.get();
     return 0;
 }

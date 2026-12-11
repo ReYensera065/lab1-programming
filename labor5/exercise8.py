@@ -1,4 +1,4 @@
-print ("|  Y  |  X  |")
+print ("|  X  |  Y  |")
 for x in range (-5,5+1):
     F = x**2 -2*x +1
-    print(f"  {F} | {x}  ")
+    print(f"  {x} | {F}  ")

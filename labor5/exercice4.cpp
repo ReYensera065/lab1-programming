@@ -33,6 +33,6 @@ int main(){
         std::cout << factors[i];
     }
     std::cout << "\n";
-
+    std::cin.get();
     return 0;
 }
