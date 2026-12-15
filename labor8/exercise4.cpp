@@ -32,6 +32,7 @@ int binarySearch(int arr[], int target, int low, int high) {
     return binarySearch(arr, target, low, mid - 1);
 }
 
+
 int main() {
     SetConsoleCP(65001);
     SetConsoleOutputCP(65001);

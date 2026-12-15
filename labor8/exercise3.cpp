@@ -1,6 +1,8 @@
 // Задача: Реализовать математические функции через модуль.
 
 #include "exercise3.h" //  подключаем заголовочный файл с объявлениями функций
+#include <windows.h>
+#include <iostream>
 
 int gcd(int a, int b) { // функция для нахождения наибольшего общего делителя (НОД) двух чисел
     while (b != 0) {
@@ -22,4 +24,14 @@ bool isPerfect(int n) { //  функция для проверки, являет
         if (n % i == 0) sum += i;
     }
     return sum == n;
+}
+
+int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
+
+    std::cout << gcd(13, 51) << "\n";     // 120
+    std::cout << lcm(50, 12) << "\n"; // 120
+    std::cout << isPerfect(121) << "\n";
+    return 0;
 }

@@ -5,6 +5,7 @@
 #include <windows.h> // библиотека для работы с консолью Windows, чтобы поддерживать UTF-8 кодировку
 
 
+
 int countWords(const std::string& text) { //
     std::istringstream iss(text);
     std::string word;

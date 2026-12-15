@@ -26,7 +26,7 @@ int main() {
 
     // Данные
     std::cout << std::fixed << std::setprecision(2);
-    double totalGpa = 0;
+    double totalGpa = 0; // текущий балл
 
     for (const auto& [name, age, gpa] : students) {
         std::cout << std::left << std::setw(10) << name
